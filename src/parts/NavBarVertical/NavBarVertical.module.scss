@@ -1,0 +1,210 @@
+@import "../../styles/pallete";
+
+.drawer {
+  width: 240px;
+  box-sizing: border-box;
+
+  & .storeName {
+    padding: 15px;
+    padding-top: 0;
+    align-items: center;
+
+    & .avatar {
+      border: 1px solid #e0e0e0;
+    }
+
+    & .contentCenter {
+      justify-content: center;
+    }
+
+    & .textName {
+      font-family: "Poppins";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0.2px;
+      color: #6c6b6b;
+    }
+
+    & .textStatus {
+      font-family: "Poppins";
+      font-style: normal;
+      font-weight: 500;
+      font-size: 10px;
+      line-height: 15px;
+      letter-spacing: 0.2px;
+      color: #2e90fa;
+    }
+  }
+
+  & :global .MuiPaper-root {
+    width: 220px;
+    border: none;
+    overflow-y: hidden;
+  }
+
+  & :global .MuiPaper-root:hover {
+    width: 220px;
+    border: none;
+    overflow-y: auto;
+  }
+
+  & :global .MuiPaper-root::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  & :global .MuiPaper-root:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  & :global .MuiPaper-root:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 75px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  & :global .MuiPaper-root:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+
+  // & :global .MuiPaper-root:hover::-webkit-scrollbar-thumb:hover {
+  //   background: #555;
+  // }
+
+  & .toolbar {
+    min-height: 64px;
+  }
+
+  & .menuList {
+    span {
+      font-family: "Poppins";
+    }
+
+    & .profileTitle {
+      padding-top: 8px;
+      padding-bottom: 0;
+    }
+
+    & .titleText {
+      span {
+        font-weight: 500;
+        font-size: 12px;
+        letter-spacing: 0.25em;
+        color: $secondary-30;
+      }
+    }
+
+    & .listContentItems {
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-left: 64px;
+      margin-right: 12px;
+      padding: 0.3rem 0;
+
+      & a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      & .dot {
+        display: block;
+        width: 0.8rem;
+        height: 0.8rem;
+        border-radius: 0.8rem;
+        background-color: $tertiary-2;
+      }
+    }
+
+    & .listContentItemsActive {
+      @extend .listContentItems;
+      & p {
+        color: $primary-1;
+      }
+    }
+
+    & .listItem {
+      cursor: pointer;
+
+      & .listIcon {
+        display: flex;
+        background-color: $secondary-15; // buat icon
+        border-radius: 50%;
+        padding: 0.5rem;
+
+        & svg {
+          fill: $secondary-30;
+        }
+      }
+
+      span {
+        font-style: normal;
+        font-weight: 600;
+        font-size: 14px;
+        color: $secondary-8; //buat tulisan
+      }
+
+      .orderCount {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.7rem;
+        height: 1.3rem;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        color: $secondary-13;
+        background-color: $tertiary-4;
+      }
+    }
+
+    & .listItemActive {
+      border-left: 3px solid $primary-1;
+      cursor: pointer;
+
+      & .listIcon {
+        margin-left: -3px;
+        display: flex;
+        justify-content: flex-start;
+        background-color: $primary-1;
+        border-radius: 50%;
+        padding: 0.5rem;
+
+        & svg {
+          fill: $secondary-13;
+        }
+      }
+
+      span {
+        margin-left: -3px;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 14px;
+        color: $primary-1;
+      }
+
+      .orderCount {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.7rem;
+        height: 1.3rem;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        color: $secondary-13;
+        background-color: $tertiary-2;
+      }
+    }
+  }
+
+  & .divider {
+    margin: 0 auto;
+    width: 85%;
+    border: 1px solid $secondary-21;
+  }
+}

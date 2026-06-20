@@ -1,0 +1,33 @@
+@import "../../../styles/pallete";
+
+.checkBox {
+  appearance: none;
+  background-color: $secondary-13;
+  margin: 0;
+  font: inherit;
+  width: 1.15em;
+  height: 1.15em;
+  border: 1px solid $secondary-17;
+  border-radius: 2px;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+
+  &::before {
+    content: "";
+    width: 1.05em;
+    height: 1.05em;
+    transform: scale(0);
+    transition: 120ms transform ease-in-out;
+    background-color: $primary-4;
+    border-radius: 2px;
+  }
+
+  &:checked::before {
+    transform: scale(1);
+  }
+
+  &:checked:disabled::before {
+    background-color: $secondary-7;
+  }
+}

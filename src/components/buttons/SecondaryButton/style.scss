@@ -1,0 +1,15 @@
+.secondary-button {
+  color: #7e54f1;
+  font-family: "Poppins";
+  font-size: 0.625rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border-radius: 5px;
+  border: 1px solid rgba(126, 84, 241, 0.7);
+  text-transform: none;
+  &:hover {
+    border: 1px solid rgba(126, 84, 241);
+    background-color: rgba(126, 84, 241, 0.04);
+  }
+}

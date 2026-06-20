@@ -1,0 +1,188 @@
+@import "../../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 39rem;
+  max-height: 430px;
+  overflow-y: auto;
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .modalTitle {
+      font-size: 0.875;
+      font-weight: 700;
+      color: $secondary-1;
+    }
+  }
+
+  & .content {
+    margin-top: 0.5rem;
+
+    & hr {
+      border: none;
+      border-bottom: 1px solid $secondary-32;
+    }
+
+    & h3,
+    h4 {
+      margin: 0;
+      font-family: "Poppins";
+      color: $secondary-1;
+    }
+
+    & h3 {
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    & h4 {
+      font-size: 0.75rem;
+      font-weight: 400;
+    }
+
+    & .summary {
+      margin: 1rem 0;
+
+      & .summaryItem {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.3rem;
+      }
+
+      & .summaryItem:last-child {
+        & h4 {
+          font-weight: 600;
+        }
+      }
+    }
+
+    & .deduction {
+      & .row {
+        display: grid;
+        grid-template-columns: 1.5fr 3.5fr 1fr;
+        grid-template-rows: 1fr;
+
+        & > p:last-child {
+          text-align: center;
+        }
+      }
+
+      & .noDeduction {
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-align: center;
+        font-style: italic;
+        margin: 2rem 0;
+      }
+
+      & .tableHeader {
+        @extend .row;
+        margin-top: 0.5rem;
+        background-color: $secondary-31;
+        border: 1px solid $secondary-32;
+        color: $secondary-2;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-align: left;
+        padding: 0.5rem;
+      }
+
+      & .tableData {
+        @extend .row;
+        color: $secondary-1;
+        font-size: 0.75rem;
+        font-weight: 400;
+        padding: 0.5rem;
+        border: 1px solid $secondary-32;
+        border-top: none;
+
+        & > p {
+          display: flex;
+          align-items: center;
+        }
+
+        & > p:last-child {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        & .orderNumbers {
+          width: 340px;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.5rem;
+
+          & p {
+            font-size: 0.625rem;
+            border: 1px solid $secondary-33;
+            border-radius: 0.5rem;
+            max-width: fit-content;
+            min-width: 8rem;
+            padding: 0.1rem 0.3rem;
+            text-align: center;
+          }
+        }
+      }
+    }
+
+    & .alert {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background-color: $septanary-5;
+      border: 1px solid $septanary-1;
+      border-radius: 0.5rem;
+
+      & p {
+        color: $secondary-1;
+        font-size: 0.75rem;
+        font-weight: 400;
+      }
+
+      & span {
+        font-weight: 700;
+      }
+
+      & svg {
+        color: $septanary-1;
+      }
+    }
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+}

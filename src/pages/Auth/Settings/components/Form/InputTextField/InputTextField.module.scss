@@ -1,0 +1,81 @@
+@import "../../../../../../styles/pallete";
+
+.containerInputTextField {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  font-weight: 600;
+
+  & .label {
+    color: $secondary-26;
+  }
+
+  & .labelError {
+    color: $tertiary-1;
+  }
+
+  & label {
+    margin-bottom: 0.5em;
+  }
+
+  & .MuiInputBase-root {
+    font-size: 12px;
+    font-weight: 400;
+    color: $secondary-1;
+  }
+
+  & .MuiOutlinedInput-root {
+    & fieldset {
+      border: 1px solid $secondary-1;
+    }
+  }
+
+  & .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border: 1px solid $primary-1 !important;
+  }
+
+  & .MuiOutlinedInput-input:focus {
+    border: 1px solid $primary-1 !important;
+  }
+
+  & .MuiOutlinedInput-root.Mui-error {
+    & fieldset {
+      border: 1px solid $tertiary-1;
+    }
+  }
+
+  & .MuiOutlinedInput-root:hover {
+    & fieldset {
+      border: 1px solid $primary-1;
+    }
+  }
+
+  & .MuiOutlinedInput-root {
+    & .Mui-focused fieldset {
+      border: 1px solid $primary-1 !important;
+    }
+
+    &:hover fieldset {
+      border: 1px solid $primary-1 !important;
+    }
+  }
+
+  & .textFieldHelperText {
+    font-family: "Poppins";
+    font-size: 12px;
+    font-weight: 600;
+    color: $tertiary-2;
+  }
+
+  & .formCustom {
+    & .MuiOutlinedInput-root {
+      & .Mui-focused fieldset {
+        border: 1px solid $primary-1 !important;
+      }
+
+      &:hover fieldset {
+        border: 1px solid $primary-1 !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,446 @@
+@import "../../../../styles/pallete";
+
+body {
+  margin: 0;
+}
+
+.container {
+  & .menu {
+    background-color: #774bf0;
+
+    & .menuContent {
+      width: 100%;
+      display: flex;
+      gap: 1em;
+      justify-content: center;
+      align-items: center;
+
+      & button {
+        border: 1px solid $secondary-13;
+        border-radius: 5px;
+        font-family: "Poppins";
+        font-weight: 500;
+        color: $secondary-13;
+        text-transform: none;
+      }
+    }
+  }
+
+  & .containerLogo {
+    box-shadow: 0px 4px 4px 0px #0000000d;
+
+    & svg {
+      height: 50px;
+      padding: 0.5em 0;
+    }
+  }
+
+  & .product {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-areas:
+      "productImage productHeader purchaseMenus"
+      "productImage productPrice purchaseMenus"
+      "productImage productSeller purchaseMenus"
+      "productImage productDetails purchaseMenus"
+      "productImage productDescription purchaseMenus"
+      "ratings ratings purchaseMenus"
+      "relatedProducts relatedProducts relatedProducts ";
+
+    column-gap: 50px;
+    row-gap: 15px;
+    * {
+      font-family: "Poppins";
+    }
+
+    & .divider {
+      margin-top: 15px;
+      margin-bottom: 10px;
+    }
+
+    & .productImage {
+      grid-area: productImage;
+
+      & .imageContainer {
+        position: sticky;
+        top: 150px;
+        box-shadow: 1px 2px 4px 2px rgba(0, 0, 0, 0.1);
+        border-radius: 13.1647px;
+        padding: 10px;
+        height: 350px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+      }
+      & .image {
+        width: 100%;
+        border-radius: 13px;
+      }
+
+      & .carouselContainer {
+        margin-top: 7px;
+
+        & .smallImage {
+          cursor: pointer;
+          margin-top: 1rem;
+
+          & img {
+            object-fit: contain;
+            border-radius: 8px;
+          }
+        }
+
+        & .smallImageActive {
+          @extend .smallImage;
+
+          & img {
+            border: 3px solid $primary-1;
+          }
+        }
+      }
+    }
+
+    & .purchaseMenus {
+      grid-area: purchaseMenus;
+
+      & .menuDiv {
+        box-shadow: 1px 2px 4px 2px rgba(0, 0, 0, 0.2);
+        border-radius: 13.1647px;
+        position: sticky;
+        top: 200px;
+        height: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: left;
+
+        & .deliveryDiv {
+          display: flex;
+          gap: 5px;
+          align-items: flex-start;
+
+          & .deliveryDetails {
+            width: 80%;
+            font-weight: 600;
+            font-size: 15px;
+            line-height: 22px;
+
+            color: #929292;
+
+            b {
+              font-weight: 700;
+              color: $secondary-1;
+            }
+          }
+        }
+
+        & .purchaseQuantity {
+          display: flex;
+          flex-direction: column;
+          gap: 7px;
+
+          & .quantityHeader {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 24px;
+            color: #333333;
+          }
+
+          & .quantityInput {
+            display: flex;
+            gap: 7px;
+            height: 40px;
+            width: 70%;
+            & .buttonQty {
+              background-color: $primary-1;
+              color: #ffffff;
+              min-width: 40px;
+              max-width: 40px;
+              border-radius: 5px;
+            }
+
+            & .MuiInputBase-root {
+              height: 100%;
+            }
+
+            & .MuiInputBase-root input {
+              text-align: center;
+            }
+
+            & .Mui-disabled {
+              background-color: #f3f3f3;
+            }
+          }
+        }
+
+        & .subTotalPrice {
+          & .subTotalHeader {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 24px;
+            color: #333333;
+          }
+
+          & .price {
+            margin-top: 7px;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 33px;
+            color: #333333;
+          }
+        }
+
+        & .menuButtons {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+
+          & .cartButton {
+            display: flex;
+            gap: 8px;
+            background-color: #fff;
+            border: 1px solid #dbdbdb;
+            border-radius: 5px;
+            color: $primary-1;
+          }
+
+          & .purchaseButton {
+            background-color: $primary-1;
+            border-radius: 5px;
+            color: #ffffff;
+          }
+        }
+      }
+    }
+
+    & .productHeader {
+      grid-area: productHeader;
+      padding-top: 2em;
+
+      & .productTitle {
+        width: 489px;
+        overflow: hidden;
+        word-wrap: break-word;
+        text-align: left;
+        font-weight: 700;
+        font-size: 1.7rem;
+        line-height: 48px;
+        color: $secondary-1;
+        font-family: "Poppins";
+      }
+    }
+
+    & .price {
+      color: $secondary-1;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    & .productSeller {
+      & .sellerDetails {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        margin-bottom: 1rem;
+
+        & .sellerLogo {
+          width: 2.5rem;
+          height: 2.5rem;
+          object-fit: contain;
+          border-radius: 50%;
+        }
+
+        & .seller {
+          display: flex;
+          flex-direction: column;
+          text-align: left;
+          & .sellerName {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 18px;
+            letter-spacing: 0.2px;
+            color: $secondary-1;
+          }
+
+          & .sellerLocation {
+            font-weight: 500;
+            font-size: 12px;
+            line-height: 18px;
+            letter-spacing: 0.2px;
+            color: $secondary-5;
+          }
+        }
+
+        & .visitButton {
+          margin-left: auto;
+          background-color: $primary-1;
+          border-radius: 8px;
+          padding: 0.5rem 1rem;
+          & .buttonText {
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 16px;
+            color: $secondary-13;
+            text-transform: none;
+          }
+        }
+      }
+    }
+
+    & .productDetails {
+      text-align: left;
+      & .detailsHeader {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 30px;
+      }
+      & .Mui-selected {
+        color: $primary-1;
+      }
+      & .css-1aquho2-MuiTabs-indicator {
+        background-color: $primary-1;
+      }
+      & .css-ttwr4n {
+        background-color: $primary-1;
+      }
+
+      & .variantHeader {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 30px;
+        color: $secondary-1;
+        margin-bottom: 0.5em;
+        margin-top: 1rem;
+      }
+
+      & ul {
+        margin-block-start: 0;
+        padding-inline-start: 1.5rem;
+      }
+
+      & .variantName {
+        font-size: 14px;
+        font-weight: 700;
+        color: $secondary-1;
+        text-transform: capitalize;
+        margin-top: 0.5em;
+      }
+
+      & .variantButton {
+        border: 1px solid $secondary-14;
+        border-radius: 30px;
+        text-transform: none;
+        font-size: 14px;
+        font-weight: 600;
+        color: $secondary-1;
+        margin-top: 0.3em;
+        margin-right: 0.5em;
+        padding: 0.7rem 1.3rem;
+      }
+
+      & .variantButtonActive {
+        @extend .variantButton;
+        background-color: $primary-1;
+        color: $secondary-13;
+      }
+    }
+
+    & .productDescription {
+      text-align: left;
+
+      & .descriptionHeader {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 30px;
+        color: $secondary-1;
+        margin-top: 1rem;
+      }
+    }
+
+    & .ratings {
+      margin-top: 1rem;
+      grid-area: ratings / ratings;
+
+      & .ratingDiv {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+
+        & .header {
+          font-weight: 700;
+          font-size: 20px;
+          line-height: 30px;
+          /* identical to box height */
+          color: $secondary-1;
+        }
+
+        & .tabs {
+          & .withText {
+            color: $primary-1;
+          }
+
+          & .star {
+            color: $quinary-3;
+          }
+          & .css-1aquho2-MuiTabs-indicator {
+            background-color: $primary-1;
+          }
+        }
+
+        & .rating {
+          display: flex;
+          align-items: center;
+          gap: 1.5rem;
+          padding: 1rem 1rem 1rem 0;
+          & .ratingImage {
+            border-radius: 12px;
+          }
+          & .ratingDetails {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+
+            & .name {
+              font-weight: 700;
+              font-size: 16px;
+              color: $secondary-1;
+            }
+
+            & .stars {
+              display: flex;
+              align-items: center;
+              color: $quinary-3;
+            }
+
+            & .ratingText {
+              font-weight: 400;
+              font-size: 16px;
+              color: $secondary-1;
+            }
+          }
+        }
+      }
+    }
+
+    & .relatedProducts {
+      grid-area: relatedProducts;
+
+      & .headerRow {
+        display: flex;
+        border-bottom: 1px solid $secondary-10;
+        margin-bottom: 30px;
+        & .header {
+          background-color: $primary-2;
+          padding: 1rem;
+
+          & .headerText {
+            font-weight: 700;
+            font-size: 16px;
+            color: $secondary-13;
+          }
+        }
+      }
+    }
+  }
+}

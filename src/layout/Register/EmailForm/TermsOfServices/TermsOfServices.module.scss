@@ -1,0 +1,67 @@
+@import "../../../../styles/pallete";
+
+.selectDiv {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  margin-left: 6rem;
+  margin-right: 6rem;
+  margin-top: 1rem;
+  gap: 1.5rem;
+
+  & .title {
+    font-size: 22px;
+    font-weight: 700;
+    color: $secondary-1;
+  }
+
+  & .nextButtonDiv {
+    margin-top: 1rem;
+
+    & .nextButton {
+      background: $septanary-1;
+      border-radius: 8px;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  }
+
+  .select {
+    display: flex;
+    align-items: center;
+    background: $secondary-13;
+    border: 1px solid $septanary-1;
+    border-radius: 8px;
+    gap: 1rem;
+    padding: 1rem;
+    cursor: pointer;
+
+    & .details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      p {
+        margin: 0;
+      }
+      & .title {
+        font-weight: 700;
+        font-size: 16px;
+        color: $secondary-22;
+      }
+
+      & .subtitle {
+        font-weight: 400;
+        font-size: 12px;
+        color: $secondary-24;
+      }
+    }
+  }
+}
+
+.termInfo {
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  box-shadow: 0px 3px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}

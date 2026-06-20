@@ -1,0 +1,65 @@
+@import "../../../../../styles/pallete";
+
+.container {
+  display: flex;
+  gap: 1em;
+  background-color: $secondary-12;
+  border: 1px solid $secondary-29;
+  border-radius: 5px;
+  padding: 0.7em;
+
+  & .serviceContainer {
+    flex: 1;
+  }
+
+  & input[type="checkbox"]::before {
+    background-color: $primary-1;
+  }
+
+  & .checkboxCompany {
+    align-self: center;
+  }
+
+  & .companyLogo {
+    width: 5em;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid $secondary-29;
+  }
+
+  & .companyName {
+    font-weight: 600;
+    font-size: 13px;
+    color: $secondary-1;
+  }
+
+  & .serviceType {
+    font-weight: 500;
+    font-size: 10px;
+    color: $secondary-7;
+  }
+
+  & .serviceName {
+    font-weight: 600;
+    font-size: 10px;
+    color: $secondary-1;
+    cursor: pointer;
+  }
+
+  & .serviceOptions {
+    display: flex;
+    gap: 0.3em;
+    align-items: center;
+
+    & input[type="checkbox"] {
+      width: 0.9em;
+      height: 0.9em;
+    }
+
+    & input[type="checkbox"]::before {
+      width: 0.9em;
+      height: 0.9em;
+    }
+  }
+}

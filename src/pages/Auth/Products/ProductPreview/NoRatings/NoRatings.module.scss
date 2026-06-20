@@ -1,0 +1,25 @@
+@import "../../../../../styles/pallete";
+
+.container {
+  margin-top: 3em;
+  margin-bottom: 7em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  & h3 {
+    margin: 0;
+    font-family: "Poppins";
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  & h5 {
+    margin: 0;
+    font-family: "Poppins";
+    font-size: 14px;
+    font-weight: 600;
+    color: $secondary-30;
+  }
+}

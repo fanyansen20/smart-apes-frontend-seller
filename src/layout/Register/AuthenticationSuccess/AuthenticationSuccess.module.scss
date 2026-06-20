@@ -1,0 +1,13 @@
+@import "../../../styles/pallete";
+
+.successDiv {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+
+  & img {
+    width: 380px;
+    user-select: none;
+  }
+}

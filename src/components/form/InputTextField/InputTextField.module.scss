@@ -1,0 +1,61 @@
+@import "../../../styles/pallete";
+
+.container-input-text-field {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  font-weight: 600;
+
+  & .label {
+    color: $secondary-26;
+  }
+
+  & .label-error {
+    color: $tertiary-1;
+  }
+
+  & label {
+    margin-bottom: 0.5em;
+  }
+
+  & .MuiInputBase-root {
+    font-size: 12px;
+    font-weight: 400;
+    color: $secondary-1;
+  }
+
+  & .MuiOutlinedInput-root {
+    & fieldset {
+      border: 1px solid $secondary-28;
+    }
+  }
+
+  & .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border: 1px solid $primary-1 !important;
+  }
+
+  & .MuiOutlinedInput-root.Mui-error {
+    & fieldset {
+      border: 1px solid $tertiary-1;
+    }
+  }
+
+  & .MuiOutlinedInput-root:hover {
+    & fieldset {
+      border: 1px solid $primary-1;
+    }
+  }
+
+  & .textField-helper-text {
+    font-family: "Poppins";
+    font-size: 12px;
+    font-weight: 600;
+    color: $tertiary-2;
+    margin-left: 0 !important;
+  }
+
+  & .flagContainer {
+    display: flex;
+    gap: 0.3rem;
+  }
+}

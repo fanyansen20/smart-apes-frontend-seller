@@ -1,0 +1,132 @@
+@import "../../../../styles/pallete";
+
+.content {
+  width: 100%;
+
+  & .section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  & .title {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 20px;
+    color: $secondary-1;
+    margin-bottom: 1em;
+  }
+
+  & .divider {
+    margin: 0.5em 0 0.5em 0;
+  }
+
+  p:nth-child(1) {
+    font-weight: bold;
+    color: $secondary-1;
+  }
+
+  p:nth-child(2) {
+    // margin-top: 2em;
+    // color: $secondary-7;
+    font-size: 12px;
+    // letter-spacing: 0.1em;
+  }
+
+  p:nth-child(3) {
+    margin-top: 2em;
+    color: $secondary-7;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+
+  & .templateContainer {
+    background-color: $secondary-13;
+    padding: 1em;
+    border-radius: 5px;
+    min-height: 52.3vh;
+
+    & .tabContainer {
+      margin-top: 0.7em;
+      margin-bottom: 1em;
+      padding: 0.5em;
+      border-radius: 2px;
+      background-color: $secondary-11;
+      border: 1px solid $secondary-27;
+    }
+
+    & .tabContent {
+      padding: 0.7em;
+      gap: 8px;
+    }
+  }
+
+  & .uploadContainer {
+    background-color: $secondary-13;
+    padding: 1em;
+    border-radius: 5px;
+    min-height: 52.3vh;
+
+    & .uploadComponent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.7em;
+      background-color: $secondary-11;
+      background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%237e54f1b2' stroke-width='3' stroke-dasharray='9%2c9' stroke-dashoffset='5' stroke-linecap='square'/%3e%3c/svg%3e");
+      border-radius: 5px;
+      width: 100%;
+      aspect-ratio: 5/4;
+      cursor: pointer;
+      user-select: none;
+      gap: 1em;
+
+      & .iconContainer {
+        width: 3em;
+        height: 3em;
+        background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='100' ry='100' stroke='%237E54F1' stroke-width='3' stroke-dasharray='7%2c7' stroke-dashoffset='0' stroke-linecap='butt'/%3e%3c/svg%3e");
+        border-radius: 3em;
+        padding: 0.5em;
+      }
+
+      & .iconContainerLoading {
+        position: relative;
+        width: 3em;
+        height: 3em;
+      }
+
+      & .fileUploadIcon {
+        width: 3em;
+        height: 3em;
+      }
+
+      & .fileSize {
+        color: $secondary-28;
+        font-size: 12px;
+      }
+
+      & p {
+        font-size: 20px;
+        font-weight: 700;
+        color: $secondary-3;
+        margin-top: 1em;
+        letter-spacing: 0;
+        padding: 0 13%;
+      }
+
+      & .uploadInstruction {
+        padding: 0 3em 0 3em;
+        font-size: 12px;
+        font-weight: 600;
+        color: $secondary-6;
+        text-align: center;
+
+        & .isError {
+          color: $tertiary-1;
+        }
+      }
+    }
+  }
+}

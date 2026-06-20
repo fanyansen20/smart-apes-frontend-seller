@@ -1,0 +1,123 @@
+@import "../../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 470px;
+  font-family: "Poppins";
+  max-height: 430px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+
+  & .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $secondary-15;
+
+    & .modalTitle {
+      font-size: 1em;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+  }
+
+  & .timeline {
+    max-height: 250px;
+    overflow-y: auto;
+    border: 1px dashed $secondary-10;
+    border-radius: 5px;
+    background-color: $secondary-31;
+
+    & table {
+      border-spacing: 0px;
+    }
+
+    & .timelineTitle {
+      font-weight: 500;
+      font-size: 10px;
+      color: $secondary-2;
+      padding: 0.5em 20px 0 1em;
+      width: 30%;
+      text-align: right;
+    }
+
+    & .timelineContent {
+      font-size: 11px;
+      font-weight: 500;
+      color: $secondary-2;
+      padding: 0.5em 0;
+      padding-left: 16px;
+
+      & .textBold {
+        font-weight: 700;
+      }
+
+      & .strongWord {
+        font-weight: 700;
+        color: $primary-1;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      & .imageContainer {
+        display: flex;
+        gap: 0.3rem;
+
+        & img,
+        video {
+          width: 2.5rem;
+          aspect-ratio: 1;
+          border-radius: 0.5rem;
+          object-fit: contain;
+          background-color: $secondary-33;
+          cursor: pointer;
+        }
+      }
+    }
+
+    & .line {
+      height: 100%;
+      border-left: 1px solid $secondary-9;
+
+      & p:before {
+        content: "\A";
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: $secondary-9;
+        display: inline-block;
+        margin-left: -6px;
+      }
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

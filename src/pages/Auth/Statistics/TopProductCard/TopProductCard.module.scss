@@ -1,0 +1,98 @@
+@import "../../../../styles/pallete";
+
+.container {
+  background-color: $secondary-13;
+  border-radius: 5px;
+  padding: 1em;
+  margin: 10px 0;
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+
+    & h3 {
+      margin: 0;
+      font-family: "Poppins";
+      font-size: 1rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & h5 {
+      margin: 0;
+      font-family: "Poppins";
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: $secondary-2;
+    }
+
+    & button {
+      border: 1px solid $secondary-2;
+      text-transform: none;
+      font-family: "Poppins";
+      font-size: 0.625rem;
+      font-weight: 700;
+      color: $secondary-2;
+    }
+  }
+
+  & .table {
+    width: 100%;
+    margin: 0.675rem 0;
+    border: 1px solid $secondary-10;
+    border-radius: 5px 5px 0 0;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    & .containerProduct {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      & .productImg {
+        width: 2rem;
+        aspect-ratio: 1;
+        border-radius: 5px;
+      }
+    }
+
+    & th {
+      padding: 0.9rem 0;
+      font-family: "Poppins";
+      font-size: 0.775rem;
+      font-weight: 600;
+      color: #101828;
+      border-bottom: 1px solid $secondary-10;
+    }
+
+    & td {
+      padding: 0.5rem 0;
+      font-family: "Poppins";
+      font-size: 0.775rem;
+      font-weight: 600;
+      color: #101828;
+      border-bottom: 1px solid $secondary-10;
+    }
+
+    & tr:last-child {
+      & td {
+        border-bottom: none;
+      }
+    }
+
+    & .seeMore {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: $secondary-7;
+      cursor: pointer;
+    }
+  }
+}
+
+.menuItem {
+  font-family: "Poppins";
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: $secondary-2;
+}

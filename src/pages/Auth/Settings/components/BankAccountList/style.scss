@@ -1,0 +1,64 @@
+.content-title {
+  font-weight: 600;
+}
+
+.add-bank-account-card {
+  cursor: pointer;
+  user-select: none;
+  border: none;
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='4' ry='4' stroke='%23c5c5c5' stroke-width='1.8' stroke-dasharray='6%2c 7.5' stroke-dashoffset='28' stroke-linecap='square'/%3e%3c/svg%3e");
+  border-radius: 4px;
+}
+
+.add-bank-account-text {
+  color: #888888;
+  font-family: "Poppins";
+  font-size: 0.9375rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.bank-account-name {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.bank-account-action-btn {
+  padding: 0.62rem 1.5rem;
+  font-family: "Poppins";
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.bank-account-img {
+  width: 150px;
+  height: 100%;
+}
+
+.no-bank-account {
+  height: 74vh;
+
+  & .no-bank-account-text {
+    font-family: "Poppins";
+    font-size: 1.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    color: #333333;
+  }
+
+  & .no-bank-account-desc {
+    width: 300px;
+    text-align: center;
+    font-family: "Poppins";
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    color: #9f9f9f;
+  }
+}

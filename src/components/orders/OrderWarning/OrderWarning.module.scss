@@ -1,0 +1,57 @@
+@import "../../../styles/pallete";
+
+.orderWarning {
+  border-radius: 5px;
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+
+  &__info {
+    @extend .orderWarning;
+    border: 1px solid $secondary-7;
+    background-color: $secondary-12;
+
+    & svg {
+      color: $secondary-7;
+    }
+
+    & p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: $secondary-2;
+    }
+  }
+
+  &__error {
+    @extend .orderWarning;
+    border: 1px solid $tertiary-1;
+    background-color: $tertiary-5;
+
+    & svg {
+      color: $tertiary-1;
+    }
+
+    & p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: $secondary-2;
+    }
+  }
+
+  &__primary {
+    @extend .orderWarning;
+    border: 1px solid $septanary-1;
+    background-color: $septanary-5;
+
+    & svg {
+      color: $septanary-1;
+    }
+
+    & p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: $secondary-2;
+    }
+  }
+}

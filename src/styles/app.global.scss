@@ -1,0 +1,99 @@
+// Globals
+@import "./pallete";
+@import "./breakpoints";
+
+// Common
+
+.MuiCircularProgress-colorPrimary {
+  color: $primary-3;
+}
+
+.MuiInputBase-input {
+  font-family: "Poppins";
+}
+
+.MuiTypography-root {
+  font-family: "Poppins";
+}
+
+.MuiList-root {
+  padding-top: 0;
+  padding-bottom: 0;
+
+  & li {
+    font-family: "Poppins";
+
+    & input {
+      width: 13px;
+      height: 13px;
+      margin-right: 0.3rem;
+    }
+
+    & input::before {
+      width: 13px;
+      height: 13px;
+      background-color: $primary-1;
+    }
+
+    & h5 {
+      margin: 0;
+      font-size: 13px;
+      color: $secondary-2;
+      font-weight: 600;
+    }
+  }
+}
+
+.MuiDivider-root {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.MuiStepLabel-labelContainer .Mui-completed {
+  font-family: "Poppins" !important;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: $quaternary-2;
+}
+
+.MuiStepLabel-labelContainer .Mui-active {
+  font-family: "Poppins" !important;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: $secondary-1;
+}
+
+.MuiStepLabel-labelContainer .Mui-disabled {
+  font-family: "Poppins" !important;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: $secondary-34;
+}
+
+.MuiStepLabel-iconContainer .Mui-completed {
+  color: $quaternary-2;
+}
+
+.MuiStepLabel-iconContainer .Mui-active {
+  color: $primary-1;
+}
+
+.MuiStepConnector-line {
+  border: $secondary-31;
+  border-top-style: solid;
+  border-top-width: 3px;
+  border-radius: 3px;
+}
+
+.pdf-viewer {
+  margin: 0 auto;
+  height: 99vh !important;
+  box-sizing: border-box;
+}
+
+.totalPriceMenu {
+  width: 100%;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+}

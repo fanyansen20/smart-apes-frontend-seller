@@ -1,0 +1,374 @@
+@import "../../../styles/pallete";
+
+.container {
+  position: relative;
+  margin-bottom: 1em;
+  border: 1px solid $septanary-4;
+  border-radius: 5px;
+  padding: 1em 1em 1em 1.1em;
+  page-break-inside: avoid;
+
+  & .notch {
+    position: absolute;
+    background-color: $primary-1;
+    width: 3px;
+    height: 1.5em;
+    top: 1em;
+    border-radius: 3px;
+    left: 0;
+  }
+
+  & .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $secondary-15;
+    padding-bottom: 0.5em;
+
+    & .cardHeaderLeft {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+
+      & input {
+        width: 1rem;
+        height: 1rem;
+      }
+
+      & input::before {
+        background-color: $primary-1;
+        width: 1rem;
+        height: 1rem;
+      }
+
+      p {
+        display: flex;
+        align-items: center;
+      }
+
+      & .orderState {
+        font-weight: 600;
+        font-size: 0.7rem;
+        color: $secondary-13;
+        padding: 0.3rem 0.5rem;
+        border-radius: 5px;
+        text-transform: uppercase;
+      }
+
+      & .orderState__PENDING {
+        background-color: #fdb022;
+      }
+
+      & .orderState__PROCESSING {
+        background-color: #85dff3;
+      }
+
+      & .orderState__DELIVERING {
+        background-color: #ab7aff;
+      }
+
+      & .orderState__DELIVERED {
+        background-color: #53b1fd;
+      }
+
+      & .orderState__ORDER_COMPLETE {
+        background-color: #32d583;
+      }
+
+      & .orderState__ORDER_CANCEL {
+        background-color: $secondary-7;
+      }
+
+      & .orderState__EXPIRED {
+        background-color: #f97066;
+      }
+
+      & .orderState__ORDER_DISPUTED {
+        background-color: #d92d20;
+      }
+
+      & .orderNo {
+        font-weight: 500;
+        font-size: 12px;
+        color: $primary-1;
+        margin-left: 0.3em;
+      }
+
+      & .text {
+        font-weight: 500;
+        font-size: 12px;
+        color: $secondary-7;
+        margin-left: 0.3em;
+      }
+    }
+
+    & .cardHeaderRight {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+
+      & .respondCancelHeader {
+        display: flex;
+
+        & button {
+          font-family: "Poppins";
+          font-size: 0.7rem;
+          font-weight: 600;
+          color: $tertiary-2;
+          text-transform: none;
+          text-decoration: underline;
+        }
+
+        & .cancelInfo {
+          display: flex;
+          align-items: center;
+          gap: 0.3rem;
+          border: 1px solid $tertiary-2;
+          border-radius: 5px;
+          padding: 0.3rem;
+
+          & svg {
+            fill: $tertiary-2;
+            font-size: 1rem;
+          }
+
+          & p {
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: $secondary-2;
+          }
+        }
+      }
+    }
+  }
+
+  & .noBorder {
+    border: none;
+  }
+
+  & .cardContent {
+    margin-top: 1em;
+
+    & .deliveryName {
+      font-weight: 600;
+    }
+
+    & .learnMore {
+      color: $primary-1;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    & .productContainer {
+      padding-right: 1em;
+      border: 1px solid $secondary-33;
+      border-radius: 0.5rem;
+      padding: 0.7rem;
+
+      & .bundleName {
+        display: flex;
+        gap: 0.3rem;
+        align-items: center;
+        margin-bottom: 0.3rem;
+      }
+
+      & .productInfo {
+        display: flex;
+        align-items: flex-start;
+        gap: 1em;
+      }
+
+      & .productImage {
+        margin-top: 4px;
+        width: 60px;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 5px;
+        border: 1px solid $secondary-32;
+      }
+
+      & .productName {
+        font-weight: 700;
+        font-size: 12px;
+        color: $secondary-5;
+
+        & span {
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+        }
+      }
+
+      & .priceContainer {
+        display: flex;
+        gap: 0.5em;
+        margin-bottom: 1rem;
+
+        & .productPrice {
+          font-weight: 500;
+          font-size: 12px;
+          color: $secondary-5;
+        }
+
+        & .couponContainer {
+          position: relative;
+          text-align: center;
+
+          & .cashback {
+            position: absolute;
+            font-weight: 700;
+            top: 0.5em;
+            left: 0.7em;
+            font-size: 8px;
+            color: $primary-1;
+          }
+
+          & .freeDelivery {
+            position: absolute;
+            font-weight: 700;
+            top: 0.5em;
+            left: 1.3em;
+            font-size: 8px;
+            color: $secondary-13;
+          }
+        }
+      }
+
+      & .note {
+        font-weight: 500;
+        font-size: 12px;
+        color: $secondary-5;
+      }
+
+      & .actionViewOther {
+        display: flex;
+        align-items: center;
+        font-weight: 500;
+        font-size: 12px;
+        color: $primary-1;
+        cursor: pointer;
+      }
+    }
+
+    & .leftBorder {
+      border-left: 1px solid $secondary-15;
+      padding-left: 1rem;
+    }
+
+    & .infoTitle {
+      font-weight: 600;
+      font-size: 12px;
+      color: $secondary-5;
+    }
+
+    & .infoText {
+      font-weight: 600;
+      font-size: 10px;
+      color: $secondary-19;
+    }
+
+    & .totalPrice {
+      font-weight: 700;
+      font-size: 24px;
+      color: $secondary-20;
+
+      & .tooltip {
+        min-width: 700px !important;
+      }
+    }
+
+    & .containerInfo {
+      margin-left: 1em;
+    }
+
+    & .containerInfo_tracking {
+      margin-left: 1em;
+      word-break: break-all;
+    }
+
+    & .seeOrderDetails {
+      text-align: right;
+      width: 100%;
+      font-size: 0.625rem;
+      font-weight: 700;
+      color: $primary-1;
+      cursor: pointer;
+    }
+  }
+
+  & .cardFooter {
+    margin-top: 0.5em;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5em;
+
+    & button {
+      height: 1.75rem;
+    }
+
+    & button:disabled {
+      background-color: $secondary-32;
+
+      & svg {
+        fill: $secondary-34;
+      }
+    }
+  }
+
+  & .cardFooterSplit {
+    border: 1px solid $septanary-4;
+    border-radius: 5px;
+    padding: 1rem 1rem 1rem 1.1rem;
+    margin-bottom: 1rem;
+
+    & .containerInfo {
+      & .infoTitle {
+        font-weight: 600;
+        font-size: 12px;
+        color: $secondary-5;
+      }
+
+      & .infoText {
+        font-weight: 600;
+        font-size: 10px;
+        color: $secondary-19;
+      }
+
+      & .totalPrice {
+        font-weight: 700;
+        font-size: 24px;
+        color: $secondary-20;
+
+        & .tooltip {
+          min-width: 700px !important;
+        }
+      }
+    }
+
+    & .footerSplit {
+      height: 100%;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    & button {
+      height: 1.75rem;
+    }
+
+    & button:disabled {
+      background-color: $secondary-32;
+
+      & svg {
+        fill: $secondary-34;
+      }
+    }
+  }
+}
+
+.totalPriceMenu {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+}

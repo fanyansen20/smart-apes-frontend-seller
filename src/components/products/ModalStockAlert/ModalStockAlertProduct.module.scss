@@ -1,0 +1,176 @@
+@use "../../../styles/breakpoints";
+@import "../../../styles/pallete";
+
+.modal {
+  @include breakpoints.media(xs) {
+    width: 360px;
+  }
+  @include breakpoints.media(md) {
+    width: 585px;
+  }
+
+  box-sizing: border-box;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1em;
+  font-family: "Poppins";
+
+  & .modalTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $secondary-1;
+    margin-bottom: 0.3rem;
+  }
+
+  & .modalSubtitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $secondary-4;
+  }
+
+  & .content {
+    margin-top: 1rem;
+
+    & .radioContainer {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 0.7rem;
+      margin-bottom: 1rem;
+
+      & .radioItem {
+        display: flex;
+        padding: 0.5rem 0.5rem 0.5rem 0;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid $secondary-10;
+        border-radius: 5px;
+        cursor: pointer;
+
+        & .icon {
+          width: 7rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          & svg {
+            width: 4rem;
+            aspect-ratio: 1;
+          }
+        }
+
+        & .radioTitle {
+          font-size: 0.8rem;
+          font-weight: 600;
+          color: $secondary-1;
+        }
+
+        & .radioDescription {
+          font-size: 0.7rem;
+          font-weight: 600;
+          color: $secondary-4;
+        }
+      }
+
+      & .radioItem__active {
+        background-color: rgba(126, 84, 241, 0.1);
+        border: 1px solid $primary-1;
+      }
+    }
+
+    & .setStock {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid $secondary-10;
+      border-radius: 5px;
+      background-color: #fdfdfd;
+      padding: 1rem;
+      box-shadow: 2px 2px 10px 0px #0000001a;
+
+      & div {
+        width: 100px;
+      }
+    }
+
+    & .setCustomStock {
+      border: 1px solid $secondary-10;
+      border-radius: 5px;
+      box-shadow: 2px 2px 10px 0px #0000001a;
+      max-height: 135px;
+      overflow: auto;
+
+      & table {
+        border-collapse: collapse;
+
+        & th,
+        td {
+          font-size: 0.8rem;
+          font-weight: 600;
+          color: #101828;
+          padding: 0.4rem 0.5rem;
+        }
+
+        & td {
+          border-top: 1px solid $secondary-10 !important;
+        }
+
+        & .inputContainer {
+          padding: 0 3rem;
+        }
+      }
+    }
+
+    & .information {
+      margin-top: 0.7rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: $secondary-4;
+
+      & .email {
+        font-weight: 700;
+        color: $secondary-2;
+      }
+    }
+
+    & h5 {
+      margin: 0;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #101828;
+    }
+  }
+
+  & .btnGroup {
+    text-align: center;
+    margin-top: 1em;
+
+    & button {
+      font-family: "Poppins";
+      font-size: 0.625rem;
+      font-weight: 700;
+      text-transform: none;
+    }
+
+    & .btnSubmit {
+      background-color: $primary-3;
+      color: $secondary-13;
+      width: 7em;
+    }
+
+    & .btnCancel {
+      border: 1px solid $primary-3;
+      color: $primary-3;
+      margin-right: 1em;
+      width: 7em;
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

@@ -1,0 +1,159 @@
+@import "../../../../styles/pallete";
+
+.containerTransaction {
+  background-color: $secondary-13;
+  border-radius: 5px;
+  padding: 1rem;
+
+  & a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  & .noTransaction {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0;
+
+    & h3,
+    h5 {
+      margin: 0;
+      font-family: "Poppins";
+    }
+
+    & h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: $secondary-1;
+      margin-top: 2rem;
+    }
+
+    & h5 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: $secondary-7;
+    }
+  }
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    & h3,
+    h4 {
+      margin: 0;
+      font-family: "Poppins";
+    }
+
+    & h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & h4 {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: $secondary-2;
+    }
+
+    & .querySection {
+      display: flex;
+      gap: 0.5rem;
+    }
+  }
+
+  & .transactionSection {
+    margin-top: 1.3rem;
+
+    & table {
+      border-spacing: 0;
+      width: 100%;
+      border: 1px solid $secondary-10;
+      border-radius: 5px;
+      font-family: "Poppins";
+
+      & thead {
+        & th:first-child {
+          border-radius: 5px 0 0 0;
+        }
+        & th:last-child {
+          border-radius: 0 5px 0 0;
+        }
+      }
+
+      & th {
+        font-size: 0.875rem;
+        font-weight: 600;
+        background-color: $secondary-12;
+        padding: 0.7rem 0;
+      }
+
+      & td {
+        font-size: 0.875rem;
+        font-weight: 600;
+        padding: 0.7rem 0;
+        color: $secondary-2;
+        text-align: center;
+        border-top: 1px solid $secondary-10;
+      }
+
+      & .refNumber {
+        cursor: pointer;
+        text-decoration: underline;
+      }
+
+      & .status {
+        font-size: 0.775rem;
+        padding: 0.1rem 0.9rem;
+        border-radius: 1.25rem;
+      }
+
+      & .status__Completed {
+        @extend .status;
+        color: $quaternary-2;
+        background-color: $quaternary-6;
+      }
+
+      & .status__Pending {
+        @extend .status;
+        color: $quinary-2;
+        background-color: $quinary-6;
+      }
+
+      & .status__Failed {
+        @extend .status;
+        color: $tertiary-2;
+        background-color: $tertiary-6;
+      }
+
+      & .status__Refunded {
+        @extend .status;
+        color: $septanary-1;
+        background-color: $septanary-2;
+      }
+    }
+
+    & .paginationSection {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      & .paginationDesc {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: $secondary-8;
+      }
+
+      & .pagination {
+        font-family: "Poppins";
+        font-size: 0.775rem;
+        font-weight: 600;
+        color: $secondary-7;
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+@import "../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 470px;
+  font-family: "Poppins";
+  max-height: 430px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+
+  & .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    & .modalTitle {
+      font-size: 1em;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+
+    & .modalSubtitle {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: $secondary-34;
+    }
+  }
+
+  & .productCard {
+    display: flex;
+    align-items: center;
+    border: 1px solid $secondary-32;
+    border-radius: 0.5rem;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding: 0.7rem;
+
+    & .productImage {
+      height: 60px;
+      aspect-ratio: 1;
+      object-fit: contain;
+      border: 1px solid $secondary-32;
+      border-radius: 5px;
+    }
+
+    & .productName {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: $secondary-1;
+    }
+
+    & .productQty {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: $secondary-34;
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

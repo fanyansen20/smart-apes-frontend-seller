@@ -1,0 +1,140 @@
+@use "../../../styles/breakpoints";
+@import "../../../styles/pallete";
+
+body {
+  margin: 0;
+}
+.container {
+  display: flex;
+  height: 100vh;
+
+  & .leftDiv {
+    @include breakpoints.media(xs) {
+      display: none;
+    }
+
+    @include breakpoints.media(lg) {
+      display: block;
+    }
+    width: 50%;
+    background-image: url("../../../assets/images/login.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    img {
+      height: 100%;
+      width: 100%;
+      // height: 660px;
+    }
+  }
+
+  & .rightDiv {
+    @include breakpoints.media(xs) {
+      width: 100%;
+    }
+
+    @include breakpoints.media(lg) {
+      width: 50%;
+    }
+    background-color: $secondary-13;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5.5em 0 1em 0;
+    overflow-y: auto;
+
+    &:has(ShopForm) {
+      padding: 2% 0;
+      align-items: unset;
+    }
+
+    & .loginDiv {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      width: 100%;
+      margin-left: 6rem;
+      margin-right: 6rem;
+      margin-top: 3rem;
+      gap: 1.5rem;
+
+      & .welcomeBack {
+        color: $secondary-26;
+        font-weight: 400;
+        font-size: 14px;
+      }
+
+      & .title {
+        color: $secondary-1;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      & .inputLabel {
+        color: $secondary-26;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      & .formInput {
+        border-radius: 8px;
+      }
+
+      & .signInButtonDiv {
+        margin-top: 1rem;
+
+        & .signInButton {
+          background-color: $septanary-1;
+          border-radius: 8px;
+          padding-top: 0.8rem;
+          padding-bottom: 0.8rem;
+          text-transform: none;
+        }
+      }
+
+      & .googleSignInButtonDiv {
+        & .googleSignInButton {
+          background-color: $secondary-23;
+          border-radius: 8px;
+          padding-top: 0.8rem;
+          padding-bottom: 0.8rem;
+          text-transform: none;
+        }
+      }
+
+      & .additionalLinkDiv {
+        display: flex;
+        justify-content: space-between;
+        color: $septanary-3;
+
+        .text {
+          color: $septanary-3;
+          font-size: 14px;
+        }
+
+        & .registerLinkDiv {
+          display: flex;
+
+          & .registerText {
+            @extend .text;
+            font-weight: 400;
+          }
+
+          & .registerLink {
+            @extend .text;
+            text-decoration: underline;
+            font-weight: 700;
+            cursor: pointer;
+          }
+        }
+
+        & .forgotPasswordLink {
+          font-size: 14px;
+          text-decoration: underline;
+          font-weight: 700;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

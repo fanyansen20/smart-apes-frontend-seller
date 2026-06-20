@@ -1,0 +1,169 @@
+@import "../../../../styles/pallete";
+
+.container {
+  background-color: $secondary-13;
+  border-radius: 5px;
+  padding: 1em;
+  margin: 10px 0;
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+
+    & h3 {
+      margin: 0;
+      font-family: "Poppins";
+      font-size: 1rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & h5 {
+      margin: 0;
+      font-family: "Poppins";
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: $secondary-2;
+    }
+
+    & button {
+      border: 1px solid $secondary-2;
+      text-transform: none;
+      font-family: "Poppins";
+      font-size: 0.625rem;
+      font-weight: 700;
+      color: $secondary-2;
+    }
+  }
+
+  & .summary {
+    margin-top: 1em;
+    display: flex;
+    gap: 0.5rem;
+
+    & .summaryCard {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      filter: drop-shadow(3px 3px 4px rgba(0, 0, 0, 0.1));
+      background-color: $secondary-13;
+      border: 1px solid $secondary-10;
+      border-radius: 5px;
+      width: fit-content;
+      padding: 1em;
+      min-height: 5.5rem;
+
+      & .summaryHeader {
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+
+        & p {
+          font-size: 1.125rem;
+          font-weight: 600;
+          color: #101828;
+        }
+
+        & svg {
+          fill: $primary-1;
+        }
+      }
+
+      & .summaryContent {
+        font-size: 2.25rem;
+        font-weight: 600;
+        color: #101828;
+      }
+
+      & .summaryDesc {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: $secondary-2;
+      }
+    }
+  }
+
+  & .chartContainer {
+    margin-top: 1em;
+    border: 1px solid $secondary-10;
+    border-radius: 5px;
+    padding: 1em;
+    box-sizing: border-box;
+    position: relative;
+    height: 15rem;
+
+    & canvas {
+      width: 100% !important;
+    }
+  }
+}
+
+.menuItem {
+  font-family: "Poppins";
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: $secondary-2;
+}
+
+.customTooltip {
+  background-color: $secondary-13;
+  border: 1px solid $secondary-27;
+  border-radius: 5px;
+  padding: 0.5rem;
+  font-family: "Poppins";
+
+  & .tooltipTitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & .valueContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+
+    & .tooltipValue {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+
+    & .percentage {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      border-radius: 2px;
+      padding: 0.2rem;
+
+      & svg {
+        width: 1rem;
+        height: 1rem;
+        fill: $secondary-13;
+      }
+
+      & p {
+        font-family: "Poppins";
+        font-size: 0.625rem;
+        font-weight: 600;
+        color: $secondary-13;
+      }
+    }
+
+    & .percentageUp {
+      @extend .percentage;
+      background-color: $quaternary-3;
+    }
+
+    & .percentageDown {
+      @extend .percentage;
+      background-color: $tertiary-3;
+    }
+  }
+
+  & .tooltipDate {
+    font-size: 0.625rem;
+    font-weight: 600;
+    color: $secondary-24;
+  }
+}

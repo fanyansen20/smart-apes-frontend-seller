@@ -1,0 +1,108 @@
+@import "../../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 476px;
+  max-height: 430px;
+  overflow-y: auto;
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .modalTitle {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: $secondary-1;
+    }
+  }
+
+  & .details {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+    & .detailItem {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 2rem;
+      border-bottom: 1px solid $secondary-15;
+
+      & .detailTitle {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: $secondary-2;
+      }
+
+      & .logoWrapper {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        & img {
+          width: 80px;
+          object-fit: contain;
+        }
+      }
+
+      & .detailContent {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: $secondary-2;
+      }
+    }
+  }
+
+  & .timeline {
+    border: 1px dashed $secondary-10;
+    border-radius: 5px;
+    font-family: "Poppins";
+
+    & table {
+      border-spacing: 0px;
+    }
+
+    & .timelineTitle {
+      font-weight: 500;
+      font-size: 10px;
+      color: $secondary-9;
+      padding: 0.5em 20px 0 1em;
+      width: 70%;
+      text-align: right;
+    }
+
+    & .timelineContent {
+      font-size: 11px;
+      font-weight: 500;
+      color: $secondary-2;
+      padding: 0.5em 0;
+      padding-left: 16px;
+    }
+
+    & .line {
+      height: 100%;
+      border-left: 1px solid $secondary-9;
+
+      & p:before {
+        content: "\A";
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: $secondary-9;
+        display: inline-block;
+        margin-left: -6px;
+      }
+    }
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+}

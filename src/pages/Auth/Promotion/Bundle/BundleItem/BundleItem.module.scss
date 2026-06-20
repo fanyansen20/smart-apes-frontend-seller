@@ -1,0 +1,120 @@
+@import "../../../../../styles/pallete";
+
+.bundleCard {
+  border: 1px solid $secondary-21;
+  border-radius: 8px;
+
+  & .bundleHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 0;
+
+    & p {
+      font-family: "Poppins";
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: $secondary-1;
+    }
+
+    & .bundleStatus {
+      background-color: $primary-1;
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: $secondary-13;
+      margin-left: 1rem;
+      position: relative;
+      text-transform: uppercase;
+
+      &::before {
+        content: " ";
+        width: 5px;
+        height: 2rem;
+        position: absolute;
+        left: -1rem;
+        top: -1.5px;
+        background-color: $primary-1;
+        color: $quinary-3;
+        border-radius: 5px;
+      }
+    }
+
+    & .bundleStatus__ENDED {
+      @extend .bundleStatus;
+      background-color: $tertiary-2;
+
+      &::before {
+        background-color: $tertiary-2;
+      }
+    }
+
+    & .bundleStatus__COMING_SOON {
+      @extend .bundleStatus;
+      background-color: $quinary-3;
+
+      &::before {
+        background-color: $quinary-3;
+      }
+    }
+
+    & .bundleStatus__ONGOING {
+      @extend .bundleStatus;
+      background-color: $quaternary-3;
+
+      &::before {
+        background-color: $quaternary-3;
+      }
+    }
+  }
+
+  & .warningSign {
+    margin-left: 1rem;
+
+    & section {
+      margin-bottom: 0.3rem;
+    }
+
+    & .learnMore {
+      font-weight: 600;
+    }
+  }
+
+  & .bundleContent {
+    padding: 0.5rem 1rem 1rem;
+
+    & img {
+      width: 4.3rem;
+      aspect-ratio: 1;
+      object-fit: contain;
+      border: 1px solid $secondary-33;
+      border-radius: 8px;
+      margin-right: 0.5rem;
+    }
+
+    & .infoTitle {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: $secondary-7;
+      margin-bottom: 0.35rem;
+    }
+
+    & .infoText {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+
+    & button {
+      border: 1px solid $primary-1;
+      border-radius: 8px;
+      color: $primary-1;
+      padding: 0.3rem;
+      width: 2rem;
+      aspect-ratio: 1;
+      min-width: 1rem;
+      margin-left: 0.3rem;
+    }
+  }
+}

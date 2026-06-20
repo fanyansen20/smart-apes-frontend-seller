@@ -1,0 +1,27 @@
+.se-list-font-family {
+  width: 156px;
+  height: 270px !important;
+  // position: static !important;
+  // margin-top: 45px !important;
+  // margin-left: 80px !important;
+}
+.se-list-font-size {
+  width: 140px;
+  height: 270px !important;
+  // position: static !important;
+  // margin-top: 45px !important;
+  // margin-left: 182px !important;
+}
+
+.se-submenu::-webkit-scrollbar {
+  width: 8px;
+}
+
+.se-submenu::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 4px;
+}
+
+.se-submenu::-webkit-scrollbar-track {
+  background: #fafafa;
+}

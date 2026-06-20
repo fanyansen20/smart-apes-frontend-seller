@@ -1,0 +1,37 @@
+@import "../../styles/pallete";
+
+.container404 {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  background-color: #fbefff;
+
+  & .notFoundImage {
+    width: 21em;
+    height: 21em;
+  }
+
+  & h1 {
+    font-family: "Poppins";
+    font-size: 2rem;
+    font-weight: 400;
+    color: $secondary-1;
+  }
+
+  & h3 {
+    font-family: "Poppins";
+    font-size: 1rem;
+    font-weight: 300;
+    color: $secondary-1;
+  }
+
+  & div {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,268 @@
+@import "../../../../styles/palette-v2";
+
+.container {
+  position: relative;
+  margin-bottom: 1em;
+  border: 1px solid $grey-200;
+  border-radius: 5px;
+  padding: 0.7em 1em 1em 1.1em;
+  page-break-inside: avoid;
+
+  & .notch {
+    position: absolute;
+    background-color: $brand-500;
+    width: 3px;
+    height: 1.5em;
+    top: 0.75em;
+    border-radius: 3px;
+    left: 0;
+  }
+
+  & .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $grey-0;
+    padding-bottom: 0.5em;
+
+    & .cardHeaderLeft {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+
+      & input {
+        width: 1rem;
+        height: 1rem;
+      }
+
+      & input::before {
+        background-color: $brand-500;
+        width: 1rem;
+        height: 1rem;
+      }
+
+      p {
+        display: flex;
+        align-items: center;
+      }
+
+      & .disputeState {
+        font-weight: 600;
+        font-size: 0.7rem;
+        color: $text-0;
+        padding: 0.3rem 0.5rem;
+        border-radius: 5px;
+        text-transform: uppercase;
+        background-color: $grey-100;
+      }
+
+      & .disputeState__REFUND_INITIATED,
+      .disputeState__REFUND_ISSUED,
+      .disputeState__RETURN_INITIATED,
+      .disputeState__REPLACEMENT_INITIATED,
+      .disputeState__REFUND_REJECTED,
+      .disputeState__RETURN_REJECTED,
+      .disputeState__CLOSED {
+        background-color: $error-600;
+      }
+
+      & .disputeState__RETURN_DELIVERING,
+      .disputeState__RETURN_REJECTED,
+      .disputeState__RETURN_ACKNOWLEDGED,
+      .disputeState__DISPUTE_IN_PROGRESS,
+      .disputeState__REPLACEMENT_DELIVERING,
+      .disputeState__REPLACEMENT_DELIVERED {
+        background-color: $sec-brand-500;
+      }
+
+      & .disputeState__DELIVERED,
+      .disputeState__RETURN_DELIVERED {
+        background-color: $brand-500;
+      }
+
+      & .orderNo {
+        font-weight: 500;
+        font-size: 12px;
+        color: $brand-500;
+        margin-left: 0.3em;
+      }
+
+      & .text {
+        font-weight: 500;
+        font-size: 12px;
+        color: $grey-200;
+        margin-left: 0.3em;
+      }
+    }
+
+    & .cardHeaderRight {
+      display: flex;
+      align-items: center;
+      gap: 1em;
+    }
+  }
+
+  & .alertSection {
+    margin-top: 0.5rem;
+  }
+
+  & .cardContent {
+    border: 1px solid $grey-200;
+    background-color: $grey-0;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+
+    & .productContainer {
+      display: flex;
+      align-items: flex-start;
+      gap: 1em;
+      padding-right: 1em;
+      border-right: 1px solid $grey-200;
+      padding-bottom: 1em;
+
+      & .productImage {
+        background-color: $text-0;
+        border: 1px solid $grey-50;
+        margin: 3px;
+        width: 60px;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 5px;
+      }
+
+      & .productName {
+        font-weight: 700;
+        font-size: 12px;
+        color: $text-300;
+      }
+
+      & .priceContainer {
+        display: flex;
+        gap: 0.5em;
+
+        & .productPrice {
+          font-weight: 500;
+          font-size: 12px;
+          color: $text-300;
+        }
+
+        & .couponContainer {
+          position: relative;
+          text-align: center;
+
+          & .cashback {
+            position: absolute;
+            font-weight: 700;
+            top: 0.5em;
+            left: 0.7em;
+            font-size: 8px;
+            color: $brand-500;
+          }
+
+          & .freeDelivery {
+            position: absolute;
+            font-weight: 700;
+            top: 0.5em;
+            left: 1.3em;
+            font-size: 8px;
+            color: $text-0;
+          }
+        }
+      }
+
+      & .note {
+        font-weight: 500;
+        font-size: 8px;
+        color: $text-300;
+      }
+
+      & .actionViewOther {
+        display: flex;
+        align-items: center;
+        font-weight: 500;
+        font-size: 12px;
+        color: $brand-500;
+        cursor: pointer;
+      }
+    }
+
+    & .containerInfo {
+      margin-left: 1em;
+
+      & h5 {
+        width: fit-content;
+        padding: 0.3rem 0.5rem;
+        border-radius: 5px;
+        margin: 0;
+        background-color: $error-200;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: $error-500;
+        margin-bottom: 0.5rem;
+      }
+
+      & table {
+        width: 100%;
+        border-collapse: collapse;
+
+        & .infoTitle {
+          font-size: 0.75rem;
+          font-weight: 500;
+          color: $text-200;
+        }
+
+        & .infoText {
+          font-size: 0.75rem;
+          font-weight: 600;
+          color: $text-500;
+        }
+
+        & tr {
+          & td {
+            padding: 0.5rem 0;
+          }
+        }
+      }
+
+      & .actionSection {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: center;
+        gap: 1rem;
+        cursor: pointer;
+
+        & button {
+          font-family: "Poppins";
+          text-transform: none;
+          font-size: 0.75rem;
+          font-weight: 700;
+          color: $brand-500;
+          padding: 0.3rem;
+        }
+
+        & .takeActionBtn > button {
+          background-color: $brand-500;
+          color: $text-0;
+        }
+      }
+    }
+
+    & .seeOrderDetails {
+      text-align: right;
+      width: 100%;
+      font-size: 0.625rem;
+      font-weight: 700;
+      color: $brand-500;
+      cursor: pointer;
+    }
+  }
+
+  & .cardFooter {
+    margin-top: 0.5em;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5em;
+  }
+}

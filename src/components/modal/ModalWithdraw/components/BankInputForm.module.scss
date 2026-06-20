@@ -1,0 +1,90 @@
+@import "../../../../styles/pallete";
+
+.containerBankForm {
+  & .bankFormInput {
+    margin-bottom: 1rem;
+
+    & .errorText {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: $tertiary-2;
+      margin-top: 0.3rem;
+    }
+
+    & label {
+      padding-bottom: 2rem;
+      font-family: "Poppins";
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: $secondary-2;
+    }
+
+    & .checkboxInput {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 0.5rem;
+
+      & .Mui-checked {
+        color: $primary-1 !important;
+      }
+
+      & span {
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      & label {
+        padding: 0;
+        cursor: pointer;
+      }
+    }
+
+    & .saveBank {
+      display: flex;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: $primary-1;
+      margin-top: 3px;
+    }
+
+    & .agreement {
+      font-size: 0.675rem;
+      font-weight: 500;
+      color: $secondary-2;
+    }
+
+    & input::placeholder {
+      font-size: 0.85rem;
+    }
+  }
+
+  & .btnCancel {
+    margin-bottom: 1rem;
+    border: 1px solid $primary-1;
+    text-transform: none;
+    color: $primary-1;
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 60px;
+  }
+
+  & .btnConfirm {
+    margin-bottom: 0.5rem;
+    border: 1px solid $primary-1;
+    background-color: $primary-1;
+    text-transform: none;
+    color: $secondary-13;
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 60px;
+  }
+
+  & hr {
+    border: none;
+    border-bottom: 1px solid $secondary-11;
+  }
+}

@@ -1,0 +1,81 @@
+@import "../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 450px;
+
+  & h1,
+  h3 {
+    margin: 0;
+    font-family: "Poppins";
+  }
+
+  & h1 {
+    color: $secondary-1;
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  & h3 {
+    color: $secondary-1;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  & .shareItem {
+    border-radius: 8px;
+    background-color: $secondary-32;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+
+    & img {
+      width: 4rem;
+      height: 4rem;
+      object-fit: contain;
+      border-radius: 5px;
+    }
+  }
+
+  & .shareButtonContainer {
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+
+    & .shareButton {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      & p {
+        color: $secondary-1;
+        font-size: 0.65rem;
+        font-weight: 600;
+        text-align: center;
+      }
+    }
+
+    & .copyLink {
+      @extend .shareButton;
+      cursor: pointer;
+    }
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+}

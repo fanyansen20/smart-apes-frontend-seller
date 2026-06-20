@@ -1,0 +1,36 @@
+@import "../../../../styles/pallete";
+
+.responseText {
+  font-weight: 600;
+  font-size: 14px;
+  color: $secondary-1;
+}
+
+.responseTime {
+  background-color: $senary-1;
+  border-radius: 2px;
+  font-weight: 500;
+  font-size: 10px;
+  color: $secondary-13;
+  padding: 0.5em;
+}
+
+.cancelHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid $tertiary-2;
+  border-radius: 5px;
+  padding: 0.3rem;
+
+  & svg {
+    fill: $tertiary-2;
+    font-size: 1rem;
+  }
+
+  & p {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: $secondary-2;
+  }
+}

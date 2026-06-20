@@ -1,0 +1,21 @@
+<svg width="440" height="125" viewBox="0 0 440 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.6">
+<mask id="mask0_17075_103304" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="440" height="125">
+<path d="M0 0H440V120C440 122.761 437.761 125 435 125H0V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_17075_103304)">
+<ellipse cx="127.001" cy="126.593" rx="127.001" ry="126.593" transform="matrix(0.99548 -0.0949749 0.0955942 0.99542 148.791 15.6494)" fill="url(#paint0_linear_17075_103304)"/>
+<ellipse opacity="0.5" cx="127.001" cy="126.593" rx="127.001" ry="126.593" transform="matrix(0.99548 -0.0949749 0.0955942 0.99542 227.205 53.9277)" fill="url(#paint1_linear_17075_103304)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_17075_103304" x1="39.6382" y1="-149.067" x2="146.498" y2="177.745" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7E54F1" stop-opacity="0"/>
+<stop offset="1" stop-color="#7E54F1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_17075_103304" x1="-21.8069" y1="-26.1185" x2="175.747" y2="119.939" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2F2F2"/>
+<stop offset="1" stop-color="#7E54F1"/>
+</linearGradient>
+</defs>
+</svg>

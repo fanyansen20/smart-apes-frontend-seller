@@ -1,0 +1,143 @@
+@import "../../../../../styles/pallete";
+
+.bundleDetailsContainer {
+  & h3,
+  h5 {
+    margin: 0;
+    font-family: "Poppins";
+  }
+
+  & h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & h5 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $secondary-34;
+  }
+
+  & .btnBaseSecondary {
+    font-family: "Poppins";
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: $primary-1;
+    text-transform: none;
+    background-color: $secondary-13;
+    border-radius: 8px;
+    border: 1px solid $primary-1;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  & .pageHeader {
+    display: flex;
+    justify-content: space-between;
+
+    & h1 {
+      font-family: "Poppins";
+      margin: 0;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: $secondary-1;
+    }
+
+    & button {
+      @extend .btnBaseSecondary;
+    }
+  }
+
+  & .bundleOverview {
+    background-color: $secondary-13;
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & button {
+      @extend .btnBaseSecondary;
+      margin-left: 0.5rem;
+    }
+  }
+
+  & .bundleDetails {
+    background-color: $secondary-13;
+    border-radius: 8px;
+    padding: 1rem;
+
+    & .bundleTable {
+      border: 1px solid $secondary-33;
+      border-radius: 8px;
+      margin-top: 1rem;
+
+      & hr {
+        border: none;
+        border-bottom: 1px solid $secondary-33;
+      }
+
+      & hr:last-child {
+        border: none;
+      }
+
+      & .bundleRow {
+        display: grid;
+        grid-template-columns: 1.8fr 1.2fr 0.8fr repeat(2, 0.75fr) 0.7fr;
+        grid-template-rows: 1fr;
+        grid-row-gap: 0px;
+        padding: 0.5rem 0;
+        text-align: center;
+        font-family: "Poppins";
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: $secondary-1;
+      }
+
+      & .bundleHead {
+        @extend .bundleRow;
+        background-color: $secondary-31;
+        border-radius: 8px 8px 0 0;
+      }
+
+      & .bundleItem:last-child {
+        border-radius: 0 0 8px 8px;
+      }
+
+      & .bundleVariantItem:last-child {
+        border-radius: 0 0 8px 8px;
+      }
+    }
+  }
+
+  & .bundleSummary {
+    background-color: $secondary-13;
+    border: 1px solid $secondary-33;
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    & img {
+      width: 5rem;
+      aspect-ratio: 1;
+      border: 1px solid $secondary-33;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    & p:first-child {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: $secondary-7;
+    }
+
+    & p:last-child {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+  }
+}

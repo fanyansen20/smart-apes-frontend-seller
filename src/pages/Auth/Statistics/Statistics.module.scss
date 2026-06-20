@@ -1,0 +1,27 @@
+@import "../../../styles/pallete";
+
+.container {
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+
+    & p {
+      font-size: 1.25em;
+      font-weight: 700;
+      color: $secondary-1;
+    }
+
+    & button {
+      border: 1px solid $primary-1;
+      padding-left: 1em;
+      padding-right: 1em;
+      text-transform: none;
+      font-family: "Poppins";
+      font-size: 0.825em;
+      font-weight: 700;
+      color: $primary-1;
+    }
+  }
+}

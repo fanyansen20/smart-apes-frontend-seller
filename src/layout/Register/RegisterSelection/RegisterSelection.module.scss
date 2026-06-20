@@ -1,0 +1,64 @@
+@import "../../../styles/pallete";
+
+p {
+  font-family: "Mulish" !important;
+}
+.button {
+  background-color: $secondary-23;
+  border-radius: 8px;
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+  text-transform: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.selectDiv {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  margin-left: 6rem;
+  margin-right: 6rem;
+  margin-top: 1rem;
+  gap: 3.5rem;
+
+  & .title {
+    font-size: 22px;
+    font-weight: 700;
+    color: $secondary-1;
+  }
+
+  & .googleSignupButtonDiv {
+    & .googleSignUpButton {
+      @extend .button;
+      color: $septanary-1;
+
+      & .buttonText {
+        font-weight: 700;
+        font-size: 14px;
+      }
+    }
+  }
+
+  & .emailSignUpButtonDiv {
+    & .emailSignUpButton {
+      @extend .button;
+      color: $secondary-25;
+
+      & .buttonText {
+        font-weight: 700;
+        font-size: 14px;
+      }
+    }
+  }
+
+  & .nextButtonDiv {
+    margin-top: 1rem;
+
+    & .nextButton {
+      @extend .button;
+      background: $septanary-1;
+    }
+  }
+}

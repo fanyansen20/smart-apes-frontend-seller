@@ -1,0 +1,152 @@
+@import "../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 470px;
+  font-family: "Poppins";
+  max-height: 430px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+
+  & h3,
+  h4,
+  h5 {
+    margin: 0;
+    font-family: "Poppins";
+  }
+
+  & h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & h4 {
+    font-size: 0.775rem;
+    font-weight: 600;
+    color: $secondary-1;
+    margin: 1rem 0 0.5rem 0;
+  }
+
+  & h5 {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: $secondary-4;
+  }
+
+  & .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .modalTitle {
+      font-size: 1em;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+  }
+
+  & .modalContent {
+    margin-top: 1rem;
+
+    & .selection {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border: 1px solid $secondary-10;
+      border-radius: 2px;
+      padding: 1rem;
+      margin-bottom: 0.7rem;
+      cursor: pointer;
+
+      & input::before {
+        background-color: $primary-1;
+      }
+
+      & .learnMore {
+        color: $primary-1;
+        cursor: pointer;
+      }
+
+      & .selectionItem {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+    }
+
+    & .selection__active {
+      @extend .selection;
+      border: 1px solid $primary-1;
+    }
+
+    & .selection__disabled {
+      @extend .selection;
+      color: $secondary-6;
+      background-color: $secondary-10;
+      cursor: default;
+    }
+
+    & .addressSelection {
+      border: 1px solid $secondary-33;
+      border-radius: 0.5rem;
+      background-color: $secondary-31;
+      padding: 0 1rem;
+      margin-bottom: 0.7rem;
+    }
+
+    & .addressForm {
+      margin-bottom: 0.7rem;
+
+      & .label {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: $secondary-1;
+      }
+
+      & input,
+      .textArea {
+        background-color: $secondary-13;
+      }
+    }
+
+    & .btnGroup {
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+
+      button {
+        height: 33px;
+      }
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

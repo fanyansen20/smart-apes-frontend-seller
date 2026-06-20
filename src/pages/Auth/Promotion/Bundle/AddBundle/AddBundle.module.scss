@@ -1,0 +1,451 @@
+@import "../../../../../styles/pallete";
+
+.addBundleContainer {
+  & .btnBasePrimary {
+    font-family: "Poppins";
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: $secondary-13;
+    text-transform: none;
+    background-color: $primary-1;
+    border-radius: 8px;
+  }
+
+  & h3 {
+    font-family: "Poppins";
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & h5 {
+    font-family: "Poppins";
+    margin: 0.5rem 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & .textDisabled {
+    font-family: "Poppins";
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $secondary-34;
+  }
+
+  & .pageHeader {
+    & h1 {
+      font-family: "Poppins";
+      margin: 0;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: $secondary-1;
+    }
+  }
+
+  & .overview {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-rows: 1fr;
+    grid-column-gap: 3rem;
+    grid-row-gap: 0px;
+    background-color: $secondary-13;
+    padding: 1rem;
+    border-radius: 8px;
+
+    & input {
+      font-family: "Poppins";
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: $secondary-1;
+    }
+
+    & .errorText {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: $tertiary-2;
+      margin-top: 0.3rem;
+    }
+
+    & .noLimit {
+      margin-top: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+
+      & input::before {
+        background-color: $primary-1;
+      }
+
+      & label {
+        cursor: pointer;
+        font-family: "Poppins";
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: $secondary-2;
+      }
+    }
+  }
+
+  & .bundleForms {
+    background-color: $secondary-13;
+    padding: 1rem;
+    border-radius: 8px;
+
+    & .stepperContainer {
+      background-color: $secondary-35;
+      padding: 0.7rem 3rem;
+      margin-bottom: 1rem;
+    }
+
+    & .productContainer {
+      margin-top: 1rem;
+      border: 1px solid $secondary-33;
+      border-radius: 8px;
+      font-family: "Poppins";
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: $secondary-1;
+
+      & hr {
+        border: none;
+        border-bottom: 1px solid $secondary-33;
+      }
+
+      & hr:last-child {
+        display: none;
+      }
+
+      & .gridClass {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        grid-template-columns: 0.2fr 1.7fr repeat(3, 0.7fr);
+        grid-row-gap: 0px;
+      }
+
+      & .inputWrapper {
+        padding: 1rem 1rem;
+
+        & input {
+          font-family: "Poppins";
+          font-size: 0.85rem;
+          font-weight: 500;
+          color: $secondary-1;
+        }
+      }
+
+      & .productHeader {
+        @extend .gridClass;
+        background-color: $secondary-31;
+        padding: 0.5rem 0;
+
+        & p:nth-child(3),
+        p:nth-child(4) {
+          text-align: center;
+        }
+      }
+
+      & .noProduct {
+        padding: 1rem 0;
+        text-align: center;
+        font-style: italic;
+      }
+
+      & .productItemContainer {
+        max-height: 25rem;
+        overflow-y: auto;
+
+        & .loadMore {
+          padding: 0.5rem;
+        }
+      }
+
+      & .productItem {
+        @extend .gridClass;
+        padding: 0.5rem 0;
+
+        & div:nth-child(3),
+        div:nth-child(4) {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+
+        & .selection {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          & .checkBox {
+            padding: 0 1rem;
+          }
+
+          & input {
+            border: 1px solid $primary-1;
+          }
+
+          & input::before {
+            background-color: $primary-1;
+          }
+
+          & input:disabled {
+            cursor: default;
+            border: none;
+          }
+
+          & input:disabled::before {
+            cursor: default;
+            background-color: $secondary-7;
+            color: $secondary-7;
+          }
+        }
+
+        & .productName {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+
+          & img {
+            width: 4rem;
+            aspect-ratio: 1;
+            border: 1px solid $secondary-33;
+            border-radius: 8px;
+            object-fit: contain;
+          }
+        }
+
+        & .info {
+          display: flex;
+          align-items: center;
+          font-style: italic;
+          color: $primary-1;
+        }
+
+        & .expansion {
+          padding: 0.5rem 1rem 0 0;
+          grid-area: 2 / 2 / 3 / 6;
+
+          & .variantItem {
+            display: grid;
+            grid-template-columns: 0.1fr 2.3fr repeat(2, 1fr) 0.9fr;
+            grid-template-rows: 1fr;
+            grid-column-gap: 0px;
+            grid-row-gap: 0px;
+
+            & div:first-child {
+              display: flex;
+              align-items: center;
+              padding-right: 0.5rem;
+
+              & input::before {
+                background-color: $primary-1;
+              }
+
+              & input:disabled {
+                cursor: default;
+                border: none;
+              }
+
+              & input:disabled::before {
+                cursor: default;
+                background-color: $secondary-7;
+                color: $secondary-7;
+              }
+            }
+
+            & .productInfo {
+              @extend .productName;
+
+              & img {
+                width: 3rem;
+                aspect-ratio: 1;
+              }
+
+              & .noImage {
+                margin-right: 7px;
+                width: 3rem;
+                padding: 0.2em;
+                aspect-ratio: 1;
+                border-radius: 5px;
+                border: 1px solid $secondary-10;
+                color: $secondary-10;
+                font-size: 0.7rem;
+                font-style: italic;
+                font-weight: 300;
+                text-align: center;
+              }
+            }
+          }
+
+          & .variantItem:not(:first-child) {
+            padding-top: 0.5rem;
+          }
+
+          & .variantItem:not(:last-child) {
+            border-bottom: 1px solid $secondary-33;
+            padding-bottom: 0.5rem;
+          }
+        }
+      }
+
+      & .discountGrid {
+        display: grid;
+        grid-template-columns: 1.8fr 1.2fr 0.8fr repeat(2, 0.75fr) 0.7fr;
+        grid-template-rows: 1fr;
+        grid-row-gap: 0px;
+        padding: 0.5rem 0;
+        text-align: center;
+        font-family: "Poppins";
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: $secondary-1;
+      }
+
+      & .massAction {
+        padding: 0.7rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        & .checkbox {
+          & input::before {
+            background-color: $primary-1;
+          }
+        }
+
+        & .inputField {
+          width: 7rem;
+          & p {
+            margin-bottom: 0.5rem;
+          }
+
+          & input {
+            font-size: 0.75rem !important;
+            font-weight: 600;
+            color: $secondary-1;
+          }
+        }
+
+        & .massFields {
+          display: flex;
+          align-items: center;
+          gap: 2rem;
+
+          & button {
+            @extend .btnBasePrimary;
+          }
+
+          & button:disabled {
+            @extend .btnBasePrimary;
+            background-color: $secondary-7;
+            border: 1px solid $secondary-7;
+          }
+        }
+
+        & button {
+          @extend .btnBasePrimary;
+          background-color: $secondary-13;
+          border: 1px solid $primary-1;
+          color: $primary-1;
+        }
+      }
+
+      & .discountHeader {
+        @extend .discountGrid;
+        background-color: $secondary-31;
+        border-radius: 8px 8px 0 0;
+        padding: 0.7rem 0;
+
+        & div {
+          padding-left: 0.7rem;
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+
+          & input::before {
+            background-color: $primary-1;
+          }
+        }
+      }
+
+      & .productItemDiscount {
+        padding: 0.5rem 0;
+
+        & div {
+          font-size: 0.8rem !important;
+        }
+
+        & .bundleItem:last-child {
+          border-radius: 0 0 8px 8px;
+        }
+
+        & .bundleVariantItem:last-child {
+          border-radius: 0 0 8px 8px;
+        }
+      }
+    }
+
+    & .btnHandler {
+      margin-top: 0.5rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.5rem;
+
+      & button {
+        @extend .btnBasePrimary;
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      & button:disabled {
+        @extend .btnBasePrimary;
+        background-color: $secondary-31;
+        color: $secondary-34;
+      }
+    }
+  }
+
+  & .selectedProduct {
+    background-color: $secondary-13;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .productInfo {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+
+      & img {
+        width: 5rem;
+        aspect-ratio: 1;
+        border: 1px solid $secondary-33;
+        border-radius: 8px;
+        background-color: $secondary-31;
+        object-fit: contain;
+      }
+
+      & div {
+        & p:first-child {
+          font-size: 0.75rem;
+          font-weight: 600;
+          color: $secondary-7;
+          margin-bottom: 0.5rem;
+        }
+
+        & p:last-child {
+          font-size: 0.875rem;
+          font-weight: 600;
+          color: $secondary-1;
+        }
+      }
+    }
+
+    & button {
+      @extend .btnBasePrimary;
+    }
+  }
+}

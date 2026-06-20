@@ -1,0 +1,105 @@
+@import "../../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 470px;
+  max-height: 430px;
+  overflow-y: auto;
+
+  & .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .modalTitle {
+      font-size: 0.875;
+      font-weight: 700;
+      color: $secondary-1;
+    }
+  }
+
+  & .content {
+    margin-top: 0.5rem;
+
+    & hr {
+      border: none;
+      border-bottom: 1px solid $secondary-32;
+    }
+
+    & h2,
+    h3,
+    h5 {
+      margin: 0;
+      font-family: "Poppins";
+      color: $secondary-1;
+    }
+
+    & h2 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    & h3 {
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    & h5 {
+      font-size: 0.75rem;
+      font-weight: 400;
+    }
+
+    & .priceItem {
+      margin-top: 0.7rem;
+
+      & .priceDetail {
+        margin-top: 0.3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        & .priceDetailTitle {
+          display: flex;
+          align-items: center;
+          gap: 0.3rem;
+
+          & svg {
+            fill: $secondary-1;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+}

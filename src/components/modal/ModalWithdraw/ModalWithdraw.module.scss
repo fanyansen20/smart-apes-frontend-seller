@@ -1,0 +1,79 @@
+@import "../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 510px;
+  height: 430px;
+  overflow-y: auto;
+
+  & .modalTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $secondary-1;
+    margin-bottom: 1em;
+  }
+
+  & .bankSelection {
+    & button {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      border: 1px solid $secondary-10;
+      min-height: 70px;
+      height: 6rem;
+
+      & p {
+        font-family: "Poppins";
+        font-size: 0.875rem;
+        font-weight: 700;
+        text-transform: none;
+        color: $secondary-2;
+      }
+    }
+
+    & .button__active {
+      border: 1px solid $primary-1 !important;
+    }
+
+    & hr {
+      margin-top: 1rem;
+      border: none;
+      border-bottom: 1px solid $secondary-11;
+    }
+  }
+
+  & .content {
+    margin-top: 1rem;
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+}

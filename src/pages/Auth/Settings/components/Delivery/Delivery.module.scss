@@ -1,0 +1,209 @@
+@import "../../../../../styles/pallete";
+
+.container {
+  background-color: $secondary-14;
+
+  & .card {
+    padding: 1em;
+    background-color: $secondary-13;
+    margin-bottom: 1em;
+
+    & .cardTitle {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    & .cardSubtitle {
+      font-weight: 400;
+      font-size: 12px;
+      margin-bottom: 1em;
+    }
+
+    & .selectLabel {
+      font-weight: 600;
+      font-size: 12px;
+      color: $secondary-4;
+      margin: 1em 0 0.5em 0;
+
+      & span {
+        color: $tertiary-1;
+      }
+    }
+
+    & .noDelivery {
+      margin-top: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      & img {
+        width: 15rem;
+      }
+
+      & p {
+        font-weight: 400;
+        font-size: 12px;
+        margin-bottom: 1em;
+      }
+    }
+
+    & .fleetWrapper {
+      padding: 1.3rem 1.3rem;
+      border: 1px solid $secondary-29;
+      border-radius: 5px;
+      background-color: $secondary-12;
+
+      & .fleetHeading {
+        display: flex;
+        justify-content: space-between;
+
+        & .leftHeading {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+
+          & svg {
+            color: $secondary-7;
+            cursor: pointer;
+          }
+        }
+
+        & .rightHeading {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+
+          & p {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: $secondary-1;
+          }
+        }
+      }
+
+      & .fleetContent {
+        border: 1px solid $secondary-29;
+        border-radius: 5px;
+        background-color: $secondary-13;
+        margin-top: 1rem;
+        padding: 1rem;
+
+        & h5 {
+          margin: 0;
+          font-size: 0.875rem;
+          font-weight: 600;
+          color: $secondary-1;
+        }
+
+        & h6 {
+          margin: 0;
+          font-size: 0.625rem;
+          font-weight: 600;
+          color: $secondary-7;
+        }
+
+        & .loaderSellerFleet {
+          height: 100%;
+          display: flex;
+          justify-content: flex-end;
+          align-items: center;
+        }
+
+        & .feeTypeWrapper {
+          height: 100%;
+          display: flex;
+          gap: 2rem;
+          align-items: center;
+
+          & .serviceOptions {
+            display: flex;
+            gap: 0.3em;
+            align-items: center;
+
+            & .optionName {
+              font-size: 0.75rem;
+              font-weight: 600;
+              color: $secondary-4;
+              cursor: pointer;
+            }
+
+            & input[type="checkbox"] {
+              width: 0.9em;
+              height: 0.9em;
+            }
+
+            & input[type="checkbox"]::before {
+              width: 0.9em;
+              height: 0.9em;
+              background-color: $primary-1;
+            }
+          }
+        }
+
+        & .fixedPrice {
+          & input {
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: $secondary-1;
+          }
+        }
+
+        & .customPrice {
+          display: flex;
+          gap: 1rem;
+          margin-bottom: 0.5rem;
+
+          & div {
+            flex: 1 1 auto;
+          }
+
+          & input {
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: $secondary-1;
+          }
+
+          & .toggleCustom {
+            padding-top: 0.2rem;
+          }
+        }
+      }
+    }
+  }
+
+  & .btnGroup {
+    display: flex;
+    gap: 0.5em;
+    justify-content: flex-end;
+
+    & .btnOutline {
+      border: 1px solid #7e54f1b2;
+      color: $primary-1;
+      text-transform: none;
+      font-family: "Poppins";
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    & .btnSolid {
+      border: 1px solid $primary-1;
+      background-color: $primary-1;
+      color: $secondary-13;
+      text-transform: none;
+      font-family: "Poppins";
+      font-weight: 700;
+      font-size: 12px;
+    }
+  }
+
+  & .emptyPrice {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.3rem;
+    font-size: 0.725rem;
+    font-weight: 600;
+    color: $tertiary-1;
+  }
+}

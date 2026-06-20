@@ -1,0 +1,112 @@
+@import "../../../styles/pallete";
+
+.content {
+  width: 100%;
+  font-family: "Poppins";
+  color: $secondary-1;
+
+  h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 20px;
+  }
+
+  h2 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  & .categoriesTab {
+    display: flex;
+    flex-grow: 1;
+    gap: 1.7em;
+    background-color: $secondary-13;
+    padding: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    color: $secondary-8;
+
+    & .category {
+      color: $secondary-8;
+    }
+
+    & .category__active {
+      color: $secondary-1;
+    }
+  }
+
+  & .disputeContent {
+    border-radius: 5px;
+    background-color: $secondary-13;
+    padding: 1rem;
+
+    & .filterSectionNew {
+      margin-bottom: 1rem;
+
+      & button {
+        border: 1px solid $septanary-4;
+      }
+
+      & .btnClear {
+        display: flex;
+
+        & button {
+          border: none;
+        }
+      }
+
+      & .searchBar {
+        display: flex;
+
+        & button {
+          flex-shrink: 2;
+          border-radius: 5px 0 0 5px;
+          border-right: none;
+        }
+
+        & input {
+          height: 17px;
+        }
+
+        & .searchInput fieldset {
+          border-radius: 0 5px 5px 0 !important;
+          border-color: $septanary-4;
+        }
+      }
+    }
+
+    & .processingSteps {
+      background-color: $secondary-13;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 1rem;
+
+      & .btnProcessing {
+        color: $secondary-20;
+        border: 1px solid $septanary-4;
+        & svg {
+          fill: $septanary-4;
+        }
+      }
+
+      & .btnProcessing__active {
+        background-color: #e6ddff;
+        color: $primary-1;
+        border: 1px solid $primary-1;
+        & svg {
+          fill: $primary-1;
+        }
+      }
+    }
+
+    & .emptyOrders {
+      height: 60vh;
+      margin: 2.1rem 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}

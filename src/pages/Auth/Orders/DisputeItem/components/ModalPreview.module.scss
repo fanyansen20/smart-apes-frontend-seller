@@ -1,0 +1,64 @@
+@import "../../../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 550px;
+  font-family: "Poppins";
+  max-height: 430px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 10px;
+    opacity: 0;
+  }
+
+  &:hover::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &:hover::-webkit-scrollbar-track {
+    background: $secondary-8;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background: $primary-3;
+    border-radius: 7px;
+  }
+
+  & .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $secondary-15;
+
+    & .modalTitle {
+      font-size: 1em;
+      font-weight: 600;
+      color: $secondary-1;
+    }
+  }
+
+  & .preview {
+    text-align: center;
+    margin-top: 0.5rem;
+
+    & img,
+    video {
+      max-width: 100%;
+      object-fit: contain;
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

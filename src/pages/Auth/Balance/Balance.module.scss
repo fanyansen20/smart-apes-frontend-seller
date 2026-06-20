@@ -1,0 +1,150 @@
+@import "../../../styles/pallete";
+
+.balanceContainer {
+  & h1 {
+    font-family: "Poppins";
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: $secondary-1;
+  }
+
+  & .card {
+    min-height: 180px;
+    border-radius: 5px;
+  }
+
+  & .cardLeft {
+    @extend .card;
+    background-image: url("../../../assets/images/mask-circle-balance.svg");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-color: $secondary-13;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    box-sizing: border-box;
+    font-family: "Poppins";
+
+    & h3 {
+      margin: 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & h4 {
+      margin: 0;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & h5 {
+      margin: 0;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: #101828;
+    }
+
+    & p {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #101828;
+    }
+
+    & button {
+      font-family: "Poppins";
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: $secondary-13;
+      background-color: $primary-1;
+      text-transform: none;
+      padding: 0.5rem 2rem;
+    }
+
+    & .btn_withdraw:disabled {
+      background-color: $secondary-7;
+      border: 1px solid $secondary-13;
+    }
+
+    & .activeWithdrawal {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+
+      & .date {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: $secondary-2;
+      }
+
+      & .reference {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: $secondary-2;
+        text-decoration: underline;
+      }
+
+      & .chip {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: $quinary-2;
+        background-color: $quinary-6;
+        padding: 0.1rem 0.9rem;
+        border-radius: 20px;
+      }
+    }
+  }
+
+  & .cardRight {
+    @extend .card;
+    position: relative;
+    background-image: url("../../../assets/images/background-nebula.png");
+    background-color: $primary-1;
+    background-repeat: no-repeat;
+    background-size: 120% auto;
+    background-position: bottom;
+    // background-size: contain;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 1rem;
+    font-family: "Poppins";
+    box-sizing: border-box;
+
+    & .astronaut {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      height: 180px;
+    }
+
+    & h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: $secondary-13;
+    }
+
+    & li {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: $secondary-13;
+      margin-bottom: 0.3rem;
+    }
+
+    & button {
+      background-color: $secondary-13;
+      border-radius: 100px;
+      font-family: "Poppins";
+      font-size: 0.6rem;
+      font-weight: 700;
+      color: $primary-1;
+      text-transform: none;
+      padding: 0.5rem 1rem;
+    }
+  }
+}

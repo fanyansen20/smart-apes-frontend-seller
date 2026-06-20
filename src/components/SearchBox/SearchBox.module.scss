@@ -1,0 +1,19 @@
+@import "../../styles/pallete";
+
+.searchBox {
+  input {
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+
+  input::placeholder {
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+
+  button {
+    margin: 0;
+    padding: 0;
+  }
+}

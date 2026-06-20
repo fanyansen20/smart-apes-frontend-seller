@@ -1,0 +1,49 @@
+@import "../../../../../styles/pallete";
+
+.container {
+  margin: 3em 0;
+  border-radius: 16px;
+
+  & a {
+    text-decoration: none;
+  }
+
+  & h5 {
+    margin: 0 0 1em 0;
+    font-family: "Poppins";
+    font-size: 1em;
+    font-weight: 600;
+    color: $secondary-13;
+  }
+
+  & h6 {
+    margin: 0 0 0.3em 0;
+    font-family: "Poppins";
+    font-size: 0.875em;
+    font-weight: 400;
+    color: $secondary-13;
+  }
+
+  & .socialMedia {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 0.3em;
+  }
+
+  & .contact {
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 1em;
+
+    & p {
+      font-family: "Poppins";
+      font-size: 14px;
+      font-weight: 600;
+      color: $secondary-13;
+      padding-top: 2em;
+    }
+  }
+}

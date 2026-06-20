@@ -1,0 +1,122 @@
+@use "../../../styles/breakpoints";
+@import "../../../styles/pallete";
+
+.modal {
+  @include breakpoints.media(xs) {
+    width: 360px;
+  }
+  @include breakpoints.media(md) {
+    width: 585px;
+  }
+
+  box-sizing: border-box;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1em;
+  font-family: "Poppins";
+
+  & .modalTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $secondary-1;
+    margin-bottom: 0.3rem;
+  }
+
+  & .modalSubtitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $secondary-4;
+  }
+
+  & .content {
+    margin-top: 1rem;
+
+    & .setStock {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid $secondary-10;
+      border-radius: 5px;
+      background-color: #fdfdfd;
+      padding: 1rem;
+
+      & div {
+        width: 100px;
+      }
+    }
+
+    & .disclaimer {
+      margin-top: 0.7rem;
+      padding: 0.5rem;
+      display: flex;
+      gap: 0.3rem;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid $quinary-2;
+      border-radius: 5px;
+      background-color: $quinary-7;
+
+      & svg {
+        color: $quinary-2;
+      }
+
+      & p {
+        font-size: 0.7rem;
+        font-weight: 400;
+        color: $secondary-2;
+      }
+    }
+
+    & .information {
+      margin-top: 0.7rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: $secondary-4;
+
+      & .email {
+        font-weight: 700;
+        color: $secondary-2;
+      }
+    }
+
+    & h5 {
+      margin: 0;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #101828;
+    }
+  }
+
+  & .btnGroup {
+    text-align: center;
+    margin-top: 1em;
+
+    & button {
+      font-family: "Poppins";
+      font-size: 0.625rem;
+      font-weight: 700;
+      text-transform: none;
+    }
+
+    & .btnSubmit {
+      background-color: $primary-3;
+      color: $secondary-13;
+      width: 7em;
+    }
+
+    & .btnCancel {
+      border: 1px solid $primary-3;
+      color: $primary-3;
+      margin-right: 1em;
+      width: 7em;
+    }
+  }
+}
+
+.modal:focus {
+  outline: none !important;
+}

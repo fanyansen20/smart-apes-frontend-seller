@@ -1,0 +1,33 @@
+@import "../../../../styles/pallete";
+
+.form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  margin-left: 6rem;
+  margin-right: 6rem;
+  margin-top: 1rem;
+
+  & .title {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  & .inputLabel {
+    color: $secondary-1;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  & .nextButtonDiv {
+    margin-top: 1rem;
+
+    & .nextButton {
+      background: $septanary-1;
+      border-radius: 8px;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+@import "../../../../../../styles/pallete";
+
+.bundleItem {
+  display: grid;
+  grid-template-columns: 1.8fr 1.2fr 0.8fr repeat(2, 0.75fr) 0.7fr;
+  grid-template-rows: 1fr;
+  grid-row-gap: 0px;
+  padding: 0.5rem 0;
+  text-align: center;
+  font-family: "Poppins";
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: $secondary-1;
+  background-color: $secondary-13;
+
+  & .errorText {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $tertiary-2;
+    margin-top: 0.3rem;
+  }
+
+  & input {
+    font-size: 0.75rem !important;
+    font-weight: 600;
+    color: $secondary-1;
+  }
+
+  & .product {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.7rem;
+    text-align: left;
+
+    & input::before {
+      background-color: $primary-1;
+    }
+
+    & img {
+      width: 4.3rem;
+      aspect-ratio: 1;
+      object-fit: contain;
+      border: 1px solid $secondary-33;
+      border-radius: 8px;
+      margin-right: 0.5rem;
+    }
+  }
+
+  & div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.7rem;
+  }
+}

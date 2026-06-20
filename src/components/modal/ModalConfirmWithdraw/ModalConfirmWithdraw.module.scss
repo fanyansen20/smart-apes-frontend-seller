@@ -1,0 +1,91 @@
+@import "../../../styles/pallete";
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-13;
+  border-radius: 10px;
+  padding: 1em 1.5em;
+  width: 450px;
+
+  & .modalTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $secondary-1;
+    margin-bottom: 0.5rem;
+  }
+
+  & .modalSubtitle {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $secondary-2;
+  }
+
+  & .bankAccountInfo {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid $secondary-7;
+    border-radius: 5px;
+    padding: 1rem;
+    background-color: $secondary-12;
+
+    & .infoItem {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 2rem;
+
+      & .infoTitle {
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: $secondary-2;
+      }
+
+      & .logoWrapper {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        & img {
+          width: 80px;
+          object-fit: contain;
+        }
+      }
+
+      & .infoContent {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: $secondary-2;
+      }
+    }
+  }
+
+  & .btnCancel {
+    margin-bottom: 1rem;
+    border: 1px solid $primary-1;
+    text-transform: none;
+    color: $primary-1;
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 60px;
+  }
+
+  & .btnConfirm {
+    margin-bottom: 0.5rem;
+    border: 1px solid $primary-1;
+    background-color: $primary-1;
+    text-transform: none;
+    color: $secondary-13;
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 60px;
+  }
+
+  &:focus {
+    outline: none !important;
+  }
+}

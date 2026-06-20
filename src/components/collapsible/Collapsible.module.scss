@@ -1,0 +1,33 @@
+@import "../../styles/pallete";
+
+.containerCollapsible {
+  .cardTitle {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .expandIcon {
+      display: flex;
+      align-items: center;
+      margin-right: 1rem;
+
+      & svg {
+        color: $secondary-6;
+      }
+    }
+  }
+
+  .cardCollapse {
+    overflow: hidden;
+    transition: height 0.3s ease-out;
+  }
+
+  .cardBody {
+    padding: 0.5rem;
+    font-family: "Poppins";
+    font-size: 14px;
+    font-weight: 500;
+    color: $secondary-8;
+  }
+}
